@@ -1,1 +1,0 @@
-Diataxis is a documentation framework.
